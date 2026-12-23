@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.log
+output/*
+!output/.gitkeep
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# Test files
+.pytest_cache/
+.coverage
+
+# Generated videos and temporary files
+output/*
+!output/.gitkeep
+temp/
+tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
